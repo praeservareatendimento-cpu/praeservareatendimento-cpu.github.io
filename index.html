@@ -26,7 +26,7 @@
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=e11119e7">
+<link rel="stylesheet" href="css/style.css?v=ab899ad1">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {
@@ -130,8 +130,9 @@
       <a class="nav__link" href="#solucoes" data-spy="solucoes" data-cms="menu.solucoes" data-cms-label="Menu · Item 1">Soluções</a>
       <a class="nav__link" href="produtos.html" data-cms="menu.produtos" data-cms-label="Menu · Item 2">Produtos</a>
       <a class="nav__link" href="#bem-estar" data-spy="bem-estar" data-cms="menu.bemestar" data-cms-label="Menu · Item 3">YouTube</a>
-      <a class="nav__link" href="oportunidade.html" data-cms="menu.oportunidade" data-cms-label="Menu · Item 4">Oportunidade</a>
-      <a class="nav__link" href="#duvidas" data-spy="duvidas" data-cms="menu.duvidas" data-cms-label="Menu · Item 5">Dúvidas</a>
+      <a class="nav__link" href="#depoimentos" data-spy="depoimentos" data-cms="menu.depoimentos" data-cms-label="Menu · Item 4">Depoimentos</a>
+      <a class="nav__link" href="oportunidade.html" data-cms="menu.oportunidade" data-cms-label="Menu · Item 5">Oportunidade</a>
+      <a class="nav__link" href="#duvidas" data-spy="duvidas" data-cms="menu.duvidas" data-cms-label="Menu · Item 6">Dúvidas</a>
     </nav>
     <div class="header__actions">
       <a class="btn btn--coral btn--sm" href="#contato" data-wa="" data-magnetic><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span data-cms="menu.cta" data-cms-label="Botão do topo">Fale conosco</span></a>
@@ -145,8 +146,9 @@
     <a class="drawer__link" href="#solucoes" style="--i:0"><span data-cms="menu.solucoes" data-cms-label="Menu · Item 1">Soluções</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
     <a class="drawer__link" href="produtos.html" style="--i:1"><span data-cms="menu.produtos" data-cms-label="Menu · Item 2">Produtos</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
     <a class="drawer__link" href="#bem-estar" style="--i:2"><span data-cms="menu.bemestar" data-cms-label="Menu · Item 3">YouTube</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-    <a class="drawer__link" href="oportunidade.html" style="--i:3"><span data-cms="menu.oportunidade" data-cms-label="Menu · Item 4">Oportunidade</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
-    <a class="drawer__link" href="#duvidas" style="--i:4"><span data-cms="menu.duvidas" data-cms-label="Menu · Item 5">Dúvidas</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a class="drawer__link" href="#depoimentos" style="--i:3"><span data-cms="menu.depoimentos" data-cms-label="Menu · Item 4">Depoimentos</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a class="drawer__link" href="oportunidade.html" style="--i:4"><span data-cms="menu.oportunidade" data-cms-label="Menu · Item 5">Oportunidade</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
+    <a class="drawer__link" href="#duvidas" style="--i:5"><span data-cms="menu.duvidas" data-cms-label="Menu · Item 6">Dúvidas</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a>
   </nav>
   <div class="drawer__foot">
     <a class="btn btn--coral btn--block btn--lg" href="#contato" data-wa=""><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span data-cms="menu.cta" data-cms-label="Botão do topo">Fale conosco</span></a>
@@ -426,6 +428,95 @@
   </div>
 </section>
 
+<!-- =================== DEPOIMENTOS E VÍDEOS =================== -->
+<section class="section" id="depoimentos" aria-labelledby="dep-title" data-cms-group="Depoimentos e vídeos">
+  <div class="container">
+    <div class="section-head section-head--center reveal">
+      <span class="eyebrow" data-cms="dep.rotulo" data-cms-label="Rótulo da seção">Depoimentos · Vídeos</span>
+        <h2 id="dep-title" data-cms="dep.titulo" data-cms-label="Título da seção">Exemplos de uso e depoimentos de clientes</h2>
+      <p class="lead" data-cms="dep.texto" data-cms-label="Texto" data-cms-type="multiline">Assista a demonstrações dos produtos no dia a dia e a relatos de quem já usa.</p>
+    </div>
+    <div class="dep-wrap" data-dep-wrap hidden>
+      <div class="deps">
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:0ms" data-cms-attr="data-dep-video" data-cms-key="dep1.video" data-cms-label="Vídeo 1 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep1.tipo" data-cms-label="Vídeo 1 · Tipo (Depoimento, Exemplo de uso…)">Depoimento</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep1.nome" data-cms-label="Vídeo 1 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep1.detalhe" data-cms-label="Vídeo 1 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:90ms" data-cms-attr="data-dep-video" data-cms-key="dep2.video" data-cms-label="Vídeo 2 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep2.tipo" data-cms-label="Vídeo 2 · Tipo (Depoimento, Exemplo de uso…)">Depoimento</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep2.nome" data-cms-label="Vídeo 2 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep2.detalhe" data-cms-label="Vídeo 2 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:180ms" data-cms-attr="data-dep-video" data-cms-key="dep3.video" data-cms-label="Vídeo 3 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep3.tipo" data-cms-label="Vídeo 3 · Tipo (Depoimento, Exemplo de uso…)">Depoimento</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep3.nome" data-cms-label="Vídeo 3 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep3.detalhe" data-cms-label="Vídeo 3 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:0ms" data-cms-attr="data-dep-video" data-cms-key="dep4.video" data-cms-label="Vídeo 4 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep4.tipo" data-cms-label="Vídeo 4 · Tipo (Depoimento, Exemplo de uso…)">Exemplo de uso</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep4.nome" data-cms-label="Vídeo 4 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep4.detalhe" data-cms-label="Vídeo 4 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:90ms" data-cms-attr="data-dep-video" data-cms-key="dep5.video" data-cms-label="Vídeo 5 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep5.tipo" data-cms-label="Vídeo 5 · Tipo (Depoimento, Exemplo de uso…)">Exemplo de uso</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep5.nome" data-cms-label="Vídeo 5 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep5.detalhe" data-cms-label="Vídeo 5 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+        <article class="card dep reveal" data-dep data-dep-video="" hidden style="--d:180ms" data-cms-attr="data-dep-video" data-cms-key="dep6.video" data-cms-label="Vídeo 6 · Link do YouTube ou arquivo .mp4" data-cms-hint="Cole o link do vídeo no YouTube (vale também Shorts) ou o caminho de um arquivo .mp4 enviado ao site, como videos/maria.mp4. Deixe em branco para ocultar este espaço.">
+          <div class="dep__media" data-dep-media>
+            <span class="dep__poster" aria-hidden="true"></span>
+            <span class="dep__badge" data-cms="dep6.tipo" data-cms-label="Vídeo 6 · Tipo (Depoimento, Exemplo de uso…)">Exemplo de uso</span>
+            <button class="dep__btn" type="button" aria-label="Assistir ao vídeo"><span class="dep__play"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span></button>
+          </div>
+          <div class="dep__body">
+            <strong class="dep__name" data-cms="dep6.nome" data-cms-label="Vídeo 6 · Nome ou título" data-cms-optional></strong>
+            <span class="dep__meta" data-cms="dep6.detalhe" data-cms-label="Vídeo 6 · Produto, cidade ou frase curta" data-cms-optional></span>
+          </div>
+        </article>
+      </div>
+      <p class="dep__note reveal" data-cms="dep.aviso" data-cms-label="Aviso sob os vídeos" data-cms-type="multiline">Os relatos refletem experiências individuais e os resultados podem variar de pessoa para pessoa. Os produtos não substituem diagnóstico ou tratamento médico.</p>
+    </div>
+    <div class="dep-empty reveal" data-dep-empty>
+      <span class="icon-circle icon-circle--coral"><svg class="ic ic--fill" aria-hidden="true" focusable="false"><use href="#i-play"/></svg></span>
+      <h3 data-cms="dep.vazioTitulo" data-cms-label="Aviso sem vídeos · Título">Vídeos em breve</h3>
+      <p data-cms="dep.vazioTexto" data-cms-label="Aviso sem vídeos · Texto" data-cms-type="multiline">Estamos reunindo demonstrações e relatos de clientes. Enquanto isso, você pode pedir uma demonstração pelo WhatsApp.</p>
+      <a class="btn btn--coral" href="#contato" data-wa="Olá! Vim pelo site da Praeservare e quero agendar uma demonstração." data-cms-attr="data-wa" data-cms-key="dep.vazioMsg" data-cms-label="Aviso sem vídeos · Mensagem no WhatsApp"><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-calendar"/></svg><span data-cms="dep.vazioBotao" data-cms-label="Aviso sem vídeos · Botão">Pedir demonstração</span></a>
+    </div>
+    <p class="dep__invite reveal"><span data-cms="dep.convite" data-cms-label="Convite ao cliente">Já é cliente da Praeservare? Conte como está sendo a sua experiência.</span> <a class="link-arrow" href="#contato" data-wa="Olá! Sou cliente da Praeservare e gostaria de enviar o meu depoimento." data-cms-attr="data-wa" data-cms-key="dep.conviteMsg" data-cms-label="Convite ao cliente · Mensagem no WhatsApp"><span data-cms="dep.conviteBotao" data-cms-label="Convite ao cliente · Botão">Enviar meu depoimento</span><svg class="ic" aria-hidden="true" focusable="false"><use href="#i-arrow"/></svg></a></p>
+  </div>
+</section>
+
 <section class="section certs" id="certificacoes" aria-labelledby="cert-title" data-cms-group="Certificações">
   <div class="container">
     <div class="section-head section-head--split reveal">
@@ -601,8 +692,9 @@
           <li><a href="#solucoes"><span data-cms="menu.solucoes" data-cms-label="Menu · Item 1">Soluções</span></a></li>
           <li><a href="produtos.html"><span data-cms="menu.produtos" data-cms-label="Menu · Item 2">Produtos</span></a></li>
           <li><a href="#bem-estar"><span data-cms="menu.bemestar" data-cms-label="Menu · Item 3">YouTube</span></a></li>
-          <li><a href="oportunidade.html"><span data-cms="menu.oportunidade" data-cms-label="Menu · Item 4">Oportunidade</span></a></li>
-          <li><a href="#duvidas"><span data-cms="menu.duvidas" data-cms-label="Menu · Item 5">Dúvidas</span></a></li>
+          <li><a href="#depoimentos"><span data-cms="menu.depoimentos" data-cms-label="Menu · Item 4">Depoimentos</span></a></li>
+          <li><a href="oportunidade.html"><span data-cms="menu.oportunidade" data-cms-label="Menu · Item 5">Oportunidade</span></a></li>
+          <li><a href="#duvidas"><span data-cms="menu.duvidas" data-cms-label="Menu · Item 6">Dúvidas</span></a></li>
           <li><a href="#contato"><span data-cms="menu.contato" data-cms-label="Menu · Contato">Contato</span></a></li>
         </ul>
       </nav>
@@ -649,6 +741,6 @@
   "historiaUrl": ""
 }
 </script>
-<script src="js/main.js?v=e11119e7" defer></script>
+<script src="js/main.js?v=ab899ad1" defer></script>
 </body>
 </html>
