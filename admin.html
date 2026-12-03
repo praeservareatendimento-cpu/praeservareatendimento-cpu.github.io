@@ -1266,7 +1266,8 @@ async function discardAll() {
 
 function syncBrand() {
   const logo = S.byKey.get('marca.logo'), name = S.byKey.get('marca.nome');
-  $('#bar-logo').style.backgroundImage = logo && logo.value ? `url("${logo.value}")` : '';
+  const logoSrc = logo ? (typeof logo.value === 'object' && logo.value ? logo.value.src : logo.value) : '';
+  $('#bar-logo').style.backgroundImage = logoSrc ? `url("${logoSrc}")` : '';
   $('#bar-sub').textContent = name ? `${name.value} · ${S.page}` : S.page;
 }
 
