@@ -154,6 +154,52 @@ function ytId(v) {
     });
   });
 
+  /* ---------- Depoimentos: vídeos de exemplos e de clientes ---------- */
+  safe('depoimentos', () => {
+    const wrap = $('[data-dep-wrap]'); if (!wrap) return;
+    const empty = $('[data-dep-empty]');
+    let shown = 0;
+    $$('[data-dep]', wrap).forEach(card => {
+      const raw = String(card.dataset.depVideo || '').trim();
+      const isFile = /\.(mp4|webm|m4v)(\?[^#]*)?(#.*)?$/i.test(raw);
+      const id = isFile ? '' : ytId(raw);
+      if (!isFile && !id) { card.hidden = true; return; }
+      const media = $('[data-dep-media]', card), btn = $('.dep__btn', card), poster = $('.dep__poster', card);
+      const name = ($('.dep__name', card)?.textContent || '').trim();
+      const meta = ($('.dep__meta', card)?.textContent || '').trim();
+      if (!name && !meta) { const b = $('.dep__body', card); if (b) b.hidden = true; }
+      btn.setAttribute('aria-label', name ? `Assistir ao vídeo: ${name}` : 'Assistir ao vídeo');
+      let vid = null;
+      if (isFile) {
+        vid = document.createElement('video');
+        vid.className = 'dep__vid'; vid.muted = true; vid.playsInline = true; vid.preload = 'metadata';
+        vid.src = raw.replace(/#.*$/, '') + '#t=0.1';
+        vid.setAttribute('aria-label', name || 'Vídeo');
+        vid.addEventListener('loadedmetadata', () => { if (vid.videoHeight > vid.videoWidth) card.classList.add('dep--v'); });
+        media.insertBefore(vid, media.firstChild);
+        if (poster) poster.hidden = true;
+      } else {
+        if (/\/shorts\//.test(raw)) card.classList.add('dep--v');
+        const probe = new Image();
+        probe.onload = () => { if (poster) poster.style.backgroundImage = `url(${probe.src})`; };
+        probe.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
+      }
+      btn.addEventListener('click', () => {
+        media.classList.add('is-playing'); btn.hidden = true;
+        if (vid) { vid.muted = false; vid.controls = true; vid.play().catch(() => {}); vid.focus({ preventScroll: true }); return; }
+        const f = document.createElement('iframe');
+        f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+        f.title = name || 'Vídeo da Praeservare'; f.allowFullscreen = true;
+        f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        media.appendChild(f);
+      });
+      card.hidden = false; shown++;
+    });
+    wrap.hidden = !shown;
+    if (empty) empty.hidden = !!shown;
+  });
+
   /* ---------- Menu: destaque da seção visível ---------- */
   safe('spy', () => {
     const links = $$('.nav__link[data-spy]');
