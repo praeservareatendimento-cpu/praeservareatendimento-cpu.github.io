@@ -607,7 +607,8 @@ function ytId(v) {
       m('[data-m-text]').textContent = ($('.prod__body > p', card) || {}).textContent || '';
       const img = $('.prod__media img', card), mi = m('[data-m-img]');
       const src = img ? img.getAttribute('src') : '';
-      if (src) { mi.src = src; mi.alt = img.alt || nome; mi.hidden = false; } else { mi.removeAttribute('src'); mi.hidden = true; }
+      const mbg = m('[data-m-img-bg]');
+      if (src) { mi.src = src; mi.alt = img.alt || nome; mi.hidden = false; if (mbg) { mbg.src = src; mbg.hidden = false; } } else { mi.removeAttribute('src'); mi.hidden = true; if (mbg) { mbg.removeAttribute('src'); mbg.hidden = true; } }
       const lb = $('.prod__linha', card), mb = m('[data-m-linha]');
       mb.textContent = lb ? lb.textContent : ''; if (lb && lb.dataset.linha) mb.dataset.linha = lb.dataset.linha; else delete mb.dataset.linha;
       const specs = m('[data-m-specs]'), src2 = $('.prod__specs', card);

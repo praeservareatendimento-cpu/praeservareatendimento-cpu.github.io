@@ -581,8 +581,9 @@ a.chip:hover{border-color:var(--cyan);transform:translateY(-3px);box-shadow:var(
 @keyframes modal-in{from{opacity:0;transform:translateY(34px) scale(.96)}}
 @keyframes fade{from{opacity:0}}
 .pmodal__grid{display:grid;grid-template-columns:.92fr 1.08fr;max-height:min(90vh,880px)}
-.pmodal__media{position:relative;min-height:340px;background:linear-gradient(160deg,#0f2d48,#0a2038);display:grid;place-items:center}
-.pmodal__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pmodal__media{position:relative;overflow:hidden;min-height:340px;background:linear-gradient(160deg,#0f2d48,#0a2038);display:grid;place-items:center}
+.pmodal__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+.pmodal__media img[data-m-img-bg]{object-fit:cover;filter:blur(26px) saturate(1.15);transform:scale(1.25);opacity:.9}
 .pmodal__media .prod__ph{position:static;width:110px;height:110px;padding:30px}
 .pmodal__media .line-badge{position:absolute;left:16px;top:16px;z-index:2}
 .pmodal__body{display:flex;flex-direction:column;gap:14px;padding:clamp(26px,3.4vw,42px);overflow-y:auto;max-height:min(90vh,880px)}
