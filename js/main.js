@@ -507,6 +507,7 @@ function ytId(v) {
     });
     $$('a[data-episode]').forEach(a => {
       const id = ytId(a.dataset.videoId);
+      a.hidden = !id;   /* episódio sem vídeo fica oculto */
       if (id) {
         const th = $('.ep__thumb', a);
         if (th) { const probe = new Image(); probe.onload = () => { th.style.backgroundImage = `url(${probe.src})`; th.classList.add('has-photo'); }; probe.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; }
@@ -517,6 +518,12 @@ function ytId(v) {
         else if (CONFIG.youtube) window.open(CONFIG.youtube, '_blank', 'noopener');
       });
     });
+    const grid = $('.eps');
+    if (grid) {
+      const n = $$('a[data-episode]:not([hidden])', grid).length;
+      grid.classList.toggle('eps--2', n === 2); grid.classList.toggle('eps--1', n === 1);
+      const wrapEps = grid.closest('.episodes'); if (wrapEps) wrapEps.hidden = n === 0;
+    }
   });
 
   /* ---------- Selo da linha do produto (Nipponflex / E-Energy) ---------- */
