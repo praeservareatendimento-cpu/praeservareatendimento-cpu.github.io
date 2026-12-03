@@ -324,7 +324,7 @@ fieldset.field{border:0;margin:0;padding:0;min-width:0}
 .hero__labels span:not([aria-hidden]){padding:8px 14px;border-radius:var(--r-pill);border:1px solid var(--line-2);background:rgba(60,207,242,.07);
   font:700 .7rem/1 var(--font-display);letter-spacing:.2em;text-transform:uppercase;color:var(--cyan-2)}
 .hero__labels span[aria-hidden]{display:none}
-.hero__title{margin:24px 0 24px;font-size:clamp(2.75rem,5.4vw + .6rem,5.6rem);line-height:1.01;letter-spacing:-.045em}
+.hero__title{margin:24px 0 24px;font-size:clamp(2.75rem,2.4vw + 1.5rem,3.7rem);line-height:1.04;letter-spacing:-.04em;max-width:14em;text-wrap:balance}
 .hero__sub{max-width:50ch;font-size:clamp(1.06rem,.5vw + 1rem,1.28rem);font-weight:300;color:var(--text-2)}
 .hero__cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
 .hero__sign{display:flex;align-items:center;gap:16px;margin-top:44px;font:600 .95rem var(--font-display);color:var(--text-2)}
